@@ -1,0 +1,28 @@
+#Day - 02
+'''
+Q4. Discount Eligibility
+Story:
+If amount ≥5000 → 20% discount
+If ≥3000 → 10%
+Else → no discount
+If user is premium → extra 5%
+Tag: Capgemini 2022
+Input:
+Amount = 6000
+Premium = Yes
+Output:
+Final Amount = 4500
+'''
+
+amt = int(input("Enter Amount :"))
+premium = input("Premium Membership (yes/no) :")
+
+if amt>=5000:
+    amt = amt *0.8
+elif amt>=3000:
+    amt = amt * 0.9
+
+if premium == "yes":
+    amt = amt * 0.95
+
+print("Total Bill : ",amt)
